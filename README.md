@@ -34,6 +34,20 @@ Currently, I'm building my skills in programming, Linux, networking, and cyberse
 ### 📫 Connect With Me
 - GitHub: [@belaicheradil-arch](https://github.com/belaicheradil-arch)
 - LinkedIn: Add your LinkedIn URL here
+- 
+## 🛠️ Skills & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,python,linux,bash,git,github,vscode" />
+</p>
+
+## 🎯 Areas of Interest
+- Cybersecurity
+- Cyber Defense
+- Ethical Hacking
+- Computer Networking
+- Linux Administration
+
 
 ---
 ⭐ *Learning every day, building my future in Cybersecurity.*
